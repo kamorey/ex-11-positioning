@@ -1,0 +1,63 @@
+html{
+    background-color: rgb(43, 43, 43);
+    color: white;
+    font-family: arial;
+    margin: 0;
+    padding:0;
+}
+.site-nav{
+    background-color: rgb(164, 32, 215);
+    margin: 0;
+    padding:12px;
+}
+
+.wrapper{ 
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 8px;
+    line-height: 2.75;
+}
+
+code{ 
+    font-family: arial;
+    color: pink;
+    background-color: rgb(164, 32, 215);
+    padding: 10px;
+    border-radius: 20px;
+}
+
+a{
+    color: rgb(242, 144, 161);
+    text-decoration: none;
+}
+a:hover{ color: white;
+    }
+
+.nav-links{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    flex-direction: row;
+    text-decoration: none;
+}
+
+.dropdown{
+    background-color: rgb(255, 218, 224);
+    list-style-type: none;
+    position: absolute;
+    top: 100%;
+    display: none;
+    padding: 5px;
+    box-shadow: 2px 2px 4px rgba(171, 0, 171, 0.5);
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.dropdown-trigger{ 
+    position:relative
+}
+
+.dropdown-trigger:hover .dropdown{
+    display: block;
+}
