@@ -7,8 +7,6 @@ html{
 }
 .site-nav{
     background-color: rgb(164, 32, 215);
-    margin: 0;
-    padding:12px;
 }
 
 .wrapper{ 
@@ -30,6 +28,7 @@ a{
     color: rgb(242, 144, 161);
     text-decoration: none;
 }
+
 a:hover{ color: white;
     }
 
@@ -37,9 +36,8 @@ a:hover{ color: white;
     list-style-type: none;
     display: flex;
     justify-content: space-evenly;
-    gap: 20px;
-    flex-direction: row;
-    text-decoration: none;
+    align-items: center;
+
 }
 
 .dropdown{
@@ -47,9 +45,10 @@ a:hover{ color: white;
     list-style-type: none;
     position: absolute;
     top: 100%;
+    left: 0;
     display: none;
-    padding: 5px;
-    box-shadow: 2px 2px 4px rgba(171, 0, 171, 0.5);
+    padding: 10px;
+    box-shadow: 2px 2px 4px rgba(102, 0, 131, 0.5);
     cursor: pointer;
     border-radius: 5px;
 }

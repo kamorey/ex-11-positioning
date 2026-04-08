@@ -9,16 +9,16 @@
     <body>
         <div class="wrapper">
         <header>
-        <h1> CSS Positioning: <br> <em>The Drop Down Menu</em></h1>
+        <h1> CSS Positioning:  <em>The Drop Down Menu</em></h1>
 
         <p> 
             <code>Postion:Relative</code> and 
             <code>Position:Absolute</code>
-        </p>
-        </div>
+        </p></div>
+        
 
         <nav class="site-nav"> 
-            <ul class="nav-links"> 
+            <ul class="nav-links wrapper"> 
                 <li> <a href="">Home</a></li> 
                 <li> <a href="">About</a></li> 
                 <li class="dropdown-trigger"> 
@@ -34,8 +34,8 @@
             </ul>
         </nav>
         </header>
-        <main> 
-            <div class="wrapper">
+        <main class="wrapper"> 
+            <br>
             <p>
             The parent list item needs <code>position: relative</code>
             so that the child submenu can be positioned with <code>position: absolute</code> relative 
@@ -47,6 +47,6 @@
             to its nearest ancestor that has <code>position: relative</code>. Without that ancestor,
             it positions relative to the page — which is almost never what you want.
             </p>
-        </main></div>
+        </main>
     </body>
     </html>
